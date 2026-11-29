@@ -3,69 +3,222 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Robob!</title>
+  <title>Robob | Digital Products</title>
   <style>
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
     body {
       margin: 0;
-      padding: 60px 40px;
-      background: #050505;
-      color: cyan;
-      font-family: Comic Sans, sans-serif;
+      background: #050709;
+      color: #00ffff;
+      font-family: Arial, sans-serif;
+    }
+
+    a { color: inherit; }
+
+    header {
+      position: sticky;
+      top: 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      padding: 18px 7%;
+      background: #050709;
+      border-bottom: 1px solid #124b50;
+    }
+
+    .logo {
+      font-size: 1.25rem;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    nav {
+      display: flex;
+      gap: 22px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      text-decoration: none;
+    }
+
+    nav a:hover, a:hover {
+      color: white;
     }
 
     main {
-      max-width: 800px;
+      width: min(1100px, 86%);
       margin: auto;
     }
 
-    h1, h2, p {
-      color: cyan;
+    .hero {
+      padding: 100px 0 80px;
+      border-bottom: 1px solid #124b50;
     }
 
-    .product {
-      border: 1px solid cyan;
-      border-radius: 12px;
-      padding: 20px;
-      margin: 20px 0;
+    .eyebrow {
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      font-size: 0.8rem;
+    }
+
+    h1 {
+      max-width: 800px;
+      margin: 18px 0;
+      font-size: clamp(2.7rem, 7vw, 5.5rem);
+      line-height: 1;
+    }
+
+    .hero p, .intro {
+      max-width: 650px;
+      font-size: 1.1rem;
+      line-height: 1.7;
     }
 
     .button {
       display: inline-block;
+      margin: 12px 10px 0 0;
       padding: 12px 18px;
-      border: 2px solid cyan;
-      border-radius: 8px;
-      background: transparent;
-      color: cyan;
-      text-decoration: none;
+      border: 1px solid #00ffff;
+      border-radius: 6px;
+      background: #00ffff;
+      color: #050709;
       font-weight: bold;
+      text-decoration: none;
     }
 
     .button:hover {
-      background: cyan;
-      color: black;
+      background: transparent;
+      color: #00ffff;
+    }
+
+    section {
+      padding: 65px 0;
+      border-bottom: 1px solid #124b50;
+    }
+
+    h2 {
+      margin: 0 0 10px;
+      font-size: 2rem;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 18px;
+      margin-top: 30px;
+    }
+
+    .product {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      min-height: 250px;
+      padding: 22px;
+      border: 1px solid #12636a;
+      border-radius: 10px;
+      background: #091114;
+    }
+
+    .tag {
+      margin: 0 0 18px;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+    }
+
+    .product h3 {
+      margin: 0 0 10px;
+      font-size: 1.35rem;
+    }
+
+    .product p {
+      line-height: 1.6;
+    }
+
+    .product .button {
+      margin-top: auto;
+    }
+
+    footer {
+      padding: 30px 7%;
+      text-align: center;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .hero { padding: 70px 0 55px; }
     }
   </style>
 </head>
 <body>
-  <main>
-    <h1>My Digital Shop</h1>
-    <p>Welcome! Browse my digital products below.</p>
+  <header>
+    <a class="logo" href="#">ROBOB</a>
+    <nav>
+      <a href="#products">Products</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
 
-    <section class="product">
-      <h2>Digital Product One</h2>
-      <p>A short description of your product.</p>
-      <a class="button" href="downloads/product-one.pdf" download>
-        Download
-      </a>
+  <main>
+    <section class="hero">
+      <p class="eyebrow">Welcome to Robob</p>
+      <h1>Digital things made by me.</h1>
+      <p>Browse my downloads, projects, and other digital products.</p>
+      <a class="button" href="#products">See the products</a>
     </section>
 
-    <section class="product">
-      <h2>Digital Product Two</h2>
-      <p>A short description of another product.</p>
-      <a class="button" href="downloads/product-two.pdf" download>
-        Download
-      </a>
+    <section id="products">
+      <h2>Products</h2>
+      <p class="intro">Pick something to explore or download.</p>
+
+      <div class="products">
+        <article class="product">
+          <p class="tag">Digital download</p>
+          <h3>Product One</h3>
+          <p>Write a short description of your first product here.</p>
+          <a class="button" href="downloads/product-one.zip" download>
+            Download
+          </a>
+        </article>
+
+        <article class="product">
+          <p class="tag">Digital download</p>
+          <h3>Product Two</h3>
+          <p>Write a short description of your second product here.</p>
+          <a class="button" href="downloads/product-two.zip" download>
+            Download
+          </a>
+        </article>
+
+        <article class="product">
+          <p class="tag">Coming soon</p>
+          <h3>More soon</h3>
+          <p>I’m working on more digital products. Check back later!</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About</h2>
+      <p class="intro">Add a little bit about yourself or the things you make.</p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p class="intro">Add a safe way for people to contact you here.</p>
     </section>
   </main>
+
+  <footer>© Robob</footer>
 </body>
 </html>
