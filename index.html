@@ -1,2 +1,71 @@
-<h1>Hello!</h1>
-<p>Welcome to my website.</p>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Digital Shop</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 40px 20px;
+      background: #050505;
+      color: cyan;
+      font-family: Arial, sans-serif;
+    }
+
+    main {
+      max-width: 800px;
+      margin: auto;
+    }
+
+    h1, h2, p {
+      color: cyan;
+    }
+
+    .product {
+      border: 1px solid cyan;
+      border-radius: 12px;
+      padding: 20px;
+      margin: 20px 0;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 12px 18px;
+      border: 2px solid cyan;
+      border-radius: 8px;
+      background: transparent;
+      color: cyan;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .button:hover {
+      background: cyan;
+      color: black;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>My Digital Shop</h1>
+    <p>Welcome! Browse my digital products below.</p>
+
+    <section class="product">
+      <h2>Digital Product One</h2>
+      <p>A short description of your product.</p>
+      <a class="button" href="downloads/product-one.pdf" download>
+        Download
+      </a>
+    </section>
+
+    <section class="product">
+      <h2>Digital Product Two</h2>
+      <p>A short description of another product.</p>
+      <a class="button" href="downloads/product-two.pdf" download>
+        Download
+      </a>
+    </section>
+  </main>
+</body>
+</html>
