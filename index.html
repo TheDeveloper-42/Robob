@@ -3,35 +3,40 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Robob | Digital Products</title>
-  <style>
-    * { box-sizing: border-box; }
+  <title>Robob — Digital Products</title>
 
-    html { scroll-behavior: smooth; }
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
 
     body {
       margin: 0;
       background: #050709;
-      color: #00ffff;
+      color: cyan;
       font-family: Arial, sans-serif;
     }
-
-    a { color: inherit; }
 
     header {
       position: sticky;
       top: 0;
+      z-index: 5;
       display: flex;
       justify-content: space-between;
       align-items: center;
       gap: 20px;
       padding: 18px 7%;
       background: #050709;
-      border-bottom: 1px solid #124b50;
+      border-bottom: 1px solid #12636a;
     }
 
     .logo {
-      font-size: 1.25rem;
+      color: cyan;
+      font-size: 1.3rem;
       font-weight: bold;
       text-decoration: none;
     }
@@ -39,14 +44,15 @@
     nav {
       display: flex;
       gap: 22px;
-      flex-wrap: wrap;
     }
 
     nav a {
+      color: cyan;
       text-decoration: none;
     }
 
-    nav a:hover, a:hover {
+    nav a:hover,
+    footer a:hover {
       color: white;
     }
 
@@ -57,23 +63,23 @@
 
     .hero {
       padding: 100px 0 80px;
-      border-bottom: 1px solid #124b50;
+      border-bottom: 1px solid #12636a;
     }
 
     .eyebrow {
-      text-transform: uppercase;
       letter-spacing: 3px;
-      font-size: 0.8rem;
+      text-transform: uppercase;
     }
 
     h1 {
       max-width: 800px;
       margin: 18px 0;
-      font-size: clamp(2.7rem, 7vw, 5.5rem);
+      font-size: clamp(2.8rem, 8vw, 5.5rem);
       line-height: 1;
     }
 
-    .hero p, .intro {
+    .hero p,
+    .intro {
       max-width: 650px;
       font-size: 1.1rem;
       line-height: 1.7;
@@ -81,11 +87,11 @@
 
     .button {
       display: inline-block;
-      margin: 12px 10px 0 0;
+      margin-top: 15px;
       padding: 12px 18px;
-      border: 1px solid #00ffff;
+      border: 1px solid cyan;
       border-radius: 6px;
-      background: #00ffff;
+      background: cyan;
       color: #050709;
       font-weight: bold;
       text-decoration: none;
@@ -93,12 +99,12 @@
 
     .button:hover {
       background: transparent;
-      color: #00ffff;
+      color: cyan;
     }
 
     section {
       padding: 65px 0;
-      border-bottom: 1px solid #124b50;
+      border-bottom: 1px solid #12636a;
     }
 
     h2 {
@@ -114,10 +120,9 @@
     }
 
     .product {
-      display: flex;
-      flex-direction: column;
-      align-items: flex-start;
-      min-height: 250px;
+      position: relative;
+      min-height: 280px;
+      overflow: hidden;
       padding: 22px;
       border: 1px solid #12636a;
       border-radius: 10px;
@@ -125,28 +130,61 @@
     }
 
     .tag {
-      margin: 0 0 18px;
-      font-size: 0.8rem;
-      text-transform: uppercase;
       letter-spacing: 2px;
+      text-transform: uppercase;
+      font-size: 0.8rem;
     }
 
     .product h3 {
-      margin: 0 0 10px;
-      font-size: 1.35rem;
+      margin-top: 25px;
+      font-size: 1.4rem;
     }
 
     .product p {
       line-height: 1.6;
     }
 
-    .product .button {
-      margin-top: auto;
+    .tape {
+      position: absolute;
+      top: 50%;
+      left: -15%;
+      width: 130%;
+      height: 34px;
+      border: 1px solid cyan;
+      background: repeating-linear-gradient(
+        90deg,
+        #00cfff 0 20px,
+        #050709 20px 40px
+      );
+      transform: rotate(32deg);
+      pointer-events: none;
+    }
+
+    .tape.second {
+      transform: rotate(-32deg);
+    }
+
+    .coming-soon {
+      position: absolute;
+      z-index: 1;
+      top: 50%;
+      left: 50%;
+      padding: 10px 14px;
+      border: 2px solid cyan;
+      background: #050709;
+      color: cyan;
+      font-weight: bold;
+      white-space: nowrap;
+      transform: translate(-50%, -50%);
     }
 
     footer {
       padding: 30px 7%;
       text-align: center;
+    }
+
+    footer a {
+      color: cyan;
     }
 
     @media (max-width: 600px) {
@@ -155,13 +193,17 @@
         flex-direction: column;
       }
 
-      .hero { padding: 70px 0 55px; }
+      .hero {
+        padding: 70px 0 55px;
+      }
     }
   </style>
 </head>
+
 <body>
   <header>
     <a class="logo" href="#">ROBOB</a>
+
     <nav>
       <a href="#products">Products</a>
       <a href="#about">About</a>
@@ -173,52 +215,60 @@
     <section class="hero">
       <p class="eyebrow">Welcome to Robob</p>
       <h1>Digital things made by me.</h1>
-      <p>Browse my downloads, projects, and other digital products.</p>
+      <p>
+        I make digital products and projects.
+        Check back soon to see what’s ready!
+      </p>
       <a class="button" href="#products">See the products</a>
     </section>
 
     <section id="products">
       <h2>Products</h2>
-      <p class="intro">Pick something to explore or download.</p>
+      <p class="intro">My digital products are being built. Check back soon!</p>
 
       <div class="products">
         <article class="product">
-          <p class="tag">Digital download</p>
+          <p class="tag">Digital product</p>
           <h3>Product One</h3>
-          <p>Write a short description of your first product here.</p>
-          <a class="button" href="downloads/product-one.zip" download>
-            Download
-          </a>
+          <p>Add a short description of your product here.</p>
+          <div class="tape"></div>
+          <div class="tape second"></div>
+          <div class="coming-soon">COMING SOON</div>
         </article>
 
         <article class="product">
-          <p class="tag">Digital download</p>
+          <p class="tag">Digital product</p>
           <h3>Product Two</h3>
-          <p>Write a short description of your second product here.</p>
-          <a class="button" href="downloads/product-two.zip" download>
-            Download
-          </a>
+          <p>Add a short description of your product here.</p>
+          <div class="tape"></div>
+          <div class="tape second"></div>
+          <div class="coming-soon">COMING SOON</div>
         </article>
 
         <article class="product">
-          <p class="tag">Coming soon</p>
-          <h3>More soon</h3>
-          <p>I’m working on more digital products. Check back later!</p>
+          <p class="tag">Digital product</p>
+          <h3>Product Three</h3>
+          <p>Add a short description of your product here.</p>
+          <div class="tape"></div>
+          <div class="tape second"></div>
+          <div class="coming-soon">COMING SOON</div>
         </article>
       </div>
     </section>
 
     <section id="about">
       <h2>About</h2>
-      <p class="intro">Add a little bit about yourself or the things you make.</p>
+      <p class="intro">Write a little bit about yourself and what you make.</p>
     </section>
 
     <section id="contact">
       <h2>Contact</h2>
-      <p class="intro">Add a safe way for people to contact you here.</p>
+      <p class="intro">Add a way for people to contact you when you’re ready.</p>
     </section>
   </main>
 
-  <footer>© Robob</footer>
+  <footer>
+    © Robob
+  </footer>
 </body>
 </html>
